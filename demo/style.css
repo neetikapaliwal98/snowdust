@@ -1,0 +1,113 @@
+* { box-sizing: border-box; margin: 0; }
+html, body { height: 100%; background: #040a1c; overflow: hidden; }
+body {
+  display: grid;
+  place-items: center;
+  color: #eaf1ff;
+  font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+}
+
+/* The stage is the whole window, or a 16:9 box in the middle when you press F. */
+#stage {
+  position: relative;
+  container-type: size;
+  width: 100vw;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+  background: #060f2c;
+}
+body.stage #stage {
+  width: min(100vw, calc(100vh * 16 / 9));
+  height: min(100vh, calc(100vw * 9 / 16));
+}
+
+/* your night scene, tinted deep blue so the white snow reads clearly */
+.bg {
+  position: absolute;
+  inset: 0;
+  background: url('./bg.jpg') center / cover no-repeat, #060f2c;
+}
+.bg::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: #1c3a8a;
+  mix-blend-mode: multiply;
+}
+.bg::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(4, 12, 40, 0.8) 0%, rgba(6, 18, 58, 0.62) 55%, rgba(8, 22, 66, 0.78) 100%);
+}
+
+.hero {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 0 6cqw;
+  text-align: center;
+}
+.kicker {
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: max(11px, 0.95cqw);
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: rgba(190, 212, 255, 0.78);
+}
+h1 {
+  font-family: 'Fraunces', Georgia, 'Times New Roman', serif;
+  font-weight: 400;
+  font-size: max(54px, 8.2cqw);
+  line-height: 1;
+  letter-spacing: -0.02em;
+  margin: 2.4cqh 0 2.6cqh;
+  color: #f4f8ff;
+  text-shadow: 0 0 2.4cqw rgba(140, 180, 255, 0.45);
+}
+h1 em { font-style: italic; color: #9cc3ff; }
+.lede {
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: max(14px, 1.35cqw);
+  line-height: 1.55;
+  color: rgba(222, 234, 255, 0.86);
+  max-width: 38em;
+}
+.install {
+  display: flex;
+  align-items: center;
+  gap: 0.9cqw;
+  margin-top: 3.4cqh;
+  padding: 0.7cqw 0.8cqw 0.7cqw 1.7cqw;
+  border-radius: 999px;
+  background: rgba(190, 215, 255, 0.12);
+  border: 1px solid rgba(190, 215, 255, 0.28);
+  backdrop-filter: blur(6px);
+  font-family: 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  font-size: max(13px, 1.4cqw);
+  color: #f1f6ff;
+}
+.install code { font: inherit; }
+.prompt { color: #7fb2ff; }
+.install button {
+  font: 500 max(12px, 1.15cqw) 'Inter', system-ui, sans-serif;
+  margin-left: 0.6cqw;
+  padding: 0.55cqw 1.4cqw;
+  border-radius: 999px;
+  border: 1px solid rgba(190, 215, 255, 0.35);
+  background: rgba(190, 215, 255, 0.2);
+  color: #f1f6ff;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+.install button:hover { background: rgba(190, 215, 255, 0.34); }
+.hint {
+  margin-top: 2.6cqh;
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: max(11px, 1cqw);
+  color: rgba(200, 218, 255, 0.62);
+}

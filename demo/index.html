@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>snowdust ❄ turn any website into a snow globe</title>
+    <meta name="description" content="Tiny dependency-free snow globe effect. Shake the mouse and the snow swirls." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;1,9..144,400&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div id="stage">
+      <div class="bg" aria-hidden="true"></div>
+      <main class="hero">
+        <p class="kicker">Open source · Tiny · No dependencies</p>
+        <h1>snow<em>dust</em></h1>
+        <p class="lede">
+          Soft, falling snow for any website. Plain JavaScript, about 4.7&nbsp;KB gzipped.
+        </p>
+        <div class="install">
+          <span class="prompt">$</span>
+          <code>npm install snowdust</code>
+          <button id="copy" type="button">Copy</button>
+        </div>
+        <p class="hint">Shake your mouse across the page to stir the snow.</p>
+      </main>
+    </div>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>
