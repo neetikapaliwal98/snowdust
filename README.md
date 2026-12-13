@@ -14,7 +14,7 @@ Turn any website into a snow globe. Soft snowflakes drift over your page, and wh
 - Plain JavaScript, a `<script>` tag, ESM, UMD and TypeScript types
 - Respects `prefers-reduced-motion`, pauses in hidden tabs, handles resize and retina screens
 
-> **Live demo:** _add your link here after you deploy the demo (see "Demo page" below)_
+> **Live demo:** https://neetikapaliwal98.github.io/snowdust/
 
 ## Install
 
